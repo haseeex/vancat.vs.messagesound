@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2026 vancat (https://github.com/haseeex) · Apache-2.0 · See LICENSE and NOTICE in the project root. -->
+<CommandTable xmlns="http://schemas.microsoft.com/VisualStudio/2005-10-18/CommandTable" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <Extern href="stdidcmd.h" />
+  <Extern href="vsshlids.h" />
+
+  <Commands package="guidMessageSoundPackage">
+    <Menus>
+      <Menu guid="guidMessageSoundCmdSet" id="MessageSoundSubMenu" priority="0x0600" type="Menu">
+        <Parent guid="guidSHLMainMenu" id="IDG_VS_MM_TOOLSADDINS" />
+        <Strings>
+          <ButtonText>MessageSound 语音</ButtonText>
+        </Strings>
+      </Menu>
+    </Menus>
+
+    <Groups>
+      <Group guid="guidMessageSoundCmdSet" id="MessageSoundMenuGroup" priority="0x0000">
+        <Parent guid="guidMessageSoundCmdSet" id="MessageSoundSubMenu" />
+      </Group>
+      <Group guid="guidMessageSoundCmdSet" id="MessageSoundOtherWindowsGroup" priority="0x0100">
+        <Parent guid="guidSHLMainMenu" id="IDG_VS_WNDO_OTRWNDWS1" />
+      </Group>
+    </Groups>
+
+    <Buttons>
+      <Button guid="guidMessageSoundCmdSet" id="cmdidOpenPanel" priority="0x0100" type="Button">
+        <Parent guid="guidMessageSoundCmdSet" id="MessageSoundOtherWindowsGroup" />
+        <Strings>
+          <ButtonText>MessageSound 语音包面板</ButtonText>
+        </Strings>
+      </Button>
+      <Button guid="guidMessageSoundCmdSet" id="cmdidOpenPanelInSubMenu" priority="0x0100" type="Button">
+        <Parent guid="guidMessageSoundCmdSet" id="MessageSoundMenuGroup" />
+        <Strings>
+          <ButtonText>打开语音包面板</ButtonText>
+        </Strings>
+      </Button>
+      <Button guid="guidMessageSoundCmdSet" id="cmdidToggleEnabled" priority="0x0200" type="Button">
+        <Parent guid="guidMessageSoundCmdSet" id="MessageSoundMenuGroup" />
+        <Strings>
+          <ButtonText>启用语音提示</ButtonText>
+        </Strings>
+      </Button>
+      <Button guid="guidMessageSoundCmdSet" id="cmdidNextPack" priority="0x0300" type="Button">
+        <Parent guid="guidMessageSoundCmdSet" id="MessageSoundMenuGroup" />
+        <Strings>
+          <ButtonText>切换到下一个语音包</ButtonText>
+        </Strings>
+      </Button>
+      <Button guid="guidMessageSoundCmdSet" id="cmdidRefreshPacks" priority="0x0400" type="Button">
+        <Parent guid="guidMessageSoundCmdSet" id="MessageSoundMenuGroup" />
+        <Strings>
+          <ButtonText>刷新语音包列表</ButtonText>
+        </Strings>
+      </Button>
+      <Button guid="guidMessageSoundCmdSet" id="cmdidOpenPacksFolder" priority="0x0500" type="Button">
+        <Parent guid="guidMessageSoundCmdSet" id="MessageSoundMenuGroup" />
+        <Strings>
+          <ButtonText>打开用户语音包目录</ButtonText>
+        </Strings>
+      </Button>
+    </Buttons>
+  </Commands>
+
+  <Symbols>
+    <GuidSymbol name="guidMessageSoundPackage" value="{7B2E4C1A-9D3F-4A6E-B1C8-2F5D8A0E6C31}" />
+    <GuidSymbol name="guidMessageSoundCmdSet" value="{A4F8D2E6-1B7C-4E9A-8D3F-5C2B7A1E9D64}">
+      <IDSymbol name="cmdidOpenPanel" value="0x0100" />
+      <IDSymbol name="cmdidOpenPanelInSubMenu" value="0x0101" />
+      <IDSymbol name="cmdidToggleEnabled" value="0x0102" />
+      <IDSymbol name="cmdidNextPack" value="0x0103" />
+      <IDSymbol name="cmdidRefreshPacks" value="0x0104" />
+      <IDSymbol name="cmdidOpenPacksFolder" value="0x0105" />
+      <IDSymbol name="MessageSoundSubMenu" value="0x1000" />
+      <IDSymbol name="MessageSoundMenuGroup" value="0x1001" />
+      <IDSymbol name="MessageSoundOtherWindowsGroup" value="0x1002" />
+    </GuidSymbol>
+  </Symbols>
+</CommandTable>

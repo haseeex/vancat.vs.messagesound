@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011" xmlns:d="http://schemas.microsoft.com/developer/vsx-schema-design/2011">
+  <Metadata>
+    <Identity Id="VisualStudio.Vancat.MessageSound" Version="1.0.5" Language="zh-CN" Publisher="vancat" />
+    <DisplayName>MessageSound 语音包</DisplayName>
+    <Description xml:space="preserve">为 Visual Studio 的构建、调试与编辑事件配上可爱的语音包提示音。
+
+功能：
+- 支持语音包切换：内置「童真大肥鱼」语音包，也可导入自定义语音包
+- 可视化语音包管理面板：语音包头像、作者、简介、事件覆盖率统计
+- 每个事件可单独查看/试听随机变体、单独静音
+- 事件覆盖：调试（开始/继续/断点/单步/异常/重启/停止）、构建（开始/成功/失败）、编辑（应用更改/保存/查找/撤销）
+- 音量调节与全局开关，可随时在工具窗口、工具菜单中切换语音包
+
+MessageSound voice packs for Visual Studio build / debug / edit events.</Description>
+    <License>LICENSE</License>
+    <Icon>Resources\Icon.png</Icon>
+    <PreviewImage>Resources\Icon.png</PreviewImage>
+    <Tags>sound, voice, audio, debug, build, message, vancat</Tags>
+  </Metadata>
+  <Installation>
+    <InstallationTarget Id="Microsoft.VisualStudio.Community" Version="[17.0,19.0)">
+      <ProductArchitecture>amd64</ProductArchitecture>
+    </InstallationTarget>
+    <InstallationTarget Id="Microsoft.VisualStudio.Pro" Version="[17.0,19.0)">
+      <ProductArchitecture>amd64</ProductArchitecture>
+    </InstallationTarget>
+    <InstallationTarget Id="Microsoft.VisualStudio.Enterprise" Version="[17.0,19.0)">
+      <ProductArchitecture>amd64</ProductArchitecture>
+    </InstallationTarget>
+  </Installation>
+  <Dependencies>
+    <Dependency Id="Microsoft.Framework.NDP" DisplayName="Microsoft .NET Framework" d:Source="Manual" Version="[4.7.2,)" />
+  </Dependencies>
+  <Prerequisites>
+    <Prerequisite Id="Microsoft.VisualStudio.Component.CoreEditor" Version="[17.0,)" DisplayName="Visual Studio 核心编辑器" />
+  </Prerequisites>
+  <Assets>
+    <Asset Type="Microsoft.VisualStudio.VsPackage" d:Source="Project" d:ProjectName="%CurrentProject%" Path="|%CurrentProject%;PkgdefProjectOutputGroup|" />
+  </Assets>
+</PackageManifest>
