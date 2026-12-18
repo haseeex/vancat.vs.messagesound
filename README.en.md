@@ -6,8 +6,17 @@ Cute voice-pack sound effects for Visual Studio build, debug, and edit events. S
 
 Works with Visual Studio 2022 (17.x) and Visual Studio 2026 (18.x).
 
+## Screenshots
+
+| Dark theme | Light theme |
+| --- | --- |
+| ![MessageSound voice pack panel (dark theme)](./docs/screenshots/panel-dark.png) | ![MessageSound voice pack panel (light theme)](./docs/screenshots/panel-light.png) |
+
+> The extension version is shown at the top of the panel; the bottom bar shows the current sound, playback progress, and playback policy.
+
 ## Contents
 
+- [Screenshots](#screenshots)
 - [Features](#features)
 - [Installation](#installation)
 - [Usage](#usage)

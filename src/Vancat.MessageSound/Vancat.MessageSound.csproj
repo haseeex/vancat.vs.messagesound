@@ -8,7 +8,7 @@
     <Nullable>disable</Nullable>
     <RootNamespace>Vancat.MessageSound</RootNamespace>
     <AssemblyName>Vancat.MessageSound</AssemblyName>
-    <Version>1.0.5</Version>
+    <Version>1.0.6</Version>
     <Authors>vancat</Authors>
     <Product>MessageSound 语音包</Product>
     <Description>为 Visual Studio 的构建、调试与编辑事件播放语音包提示音。</Description>

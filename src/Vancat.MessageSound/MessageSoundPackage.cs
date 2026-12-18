@@ -15,7 +15,7 @@ using Vancat.MessageSound.ToolWindows;
 namespace Vancat.MessageSound
 {
     [PackageRegistration(UseManagedResourcesOnly = true, AllowsBackgroundLoading = true)]
-    [InstalledProductRegistration("MessageSound 语音包", "为 Visual Studio 的构建、调试与编辑事件配上语音包提示音。", "1.0.5")]
+    [InstalledProductRegistration("MessageSound 语音包", "为 Visual Studio 的构建、调试与编辑事件配上语音包提示音。", "1.0.6")]
     [ProvideMenuResource("Menus.ctmenu", 1)]
     [ProvideToolWindow(typeof(VoicePanelToolWindow), Style = VsDockStyle.Tabbed, Window = ToolWindowGuids.SolutionExplorer)]
     [Guid(PackageGuidString)]

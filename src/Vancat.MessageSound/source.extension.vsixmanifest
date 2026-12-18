@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011" xmlns:d="http://schemas.microsoft.com/developer/vsx-schema-design/2011">
   <Metadata>
-    <Identity Id="VisualStudio.Vancat.MessageSound" Version="1.0.5" Language="zh-CN" Publisher="vancat" />
+    <Identity Id="VisualStudio.Vancat.MessageSound" Version="1.0.6" Language="zh-CN" Publisher="haseeex (vancat)" />
     <DisplayName>MessageSound 语音包</DisplayName>
     <Description xml:space="preserve">为 Visual Studio 的构建、调试与编辑事件配上可爱的语音包提示音。
 

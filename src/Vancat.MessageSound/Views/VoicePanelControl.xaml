@@ -358,7 +358,7 @@
                     <StackPanel Orientation="Horizontal">
                         <TextBlock Text="MessageSound 语音包" FontSize="22" FontWeight="Bold" Foreground="#FFFFFF" VerticalAlignment="Center" />
                         <Border Background="#33FFFFFF" CornerRadius="7" Padding="7,2" Margin="10,4,0,0" VerticalAlignment="Center">
-                            <TextBlock x:Name="VersionText" Text="v1.0.5" FontSize="11" Foreground="#FFFFFF" FontFamily="Consolas" />
+                            <TextBlock x:Name="VersionText" Text="v1.0.6" FontSize="11" Foreground="#FFFFFF" FontFamily="Consolas" />
                         </Border>
                     </StackPanel>
                     <TextBlock Text="为构建、调试与编辑事件配上你的专属语音" FontSize="12" Foreground="#E6FFFFFF" Margin="0,3,0,0" />

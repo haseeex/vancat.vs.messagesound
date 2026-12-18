@@ -6,8 +6,17 @@
 
 适用于 Visual Studio 2022 (17.x) 与 Visual Studio 2026 (18.x)。
 
+## 界面预览
+
+| 深色主题 | 浅色主题 |
+| --- | --- |
+| ![MessageSound 语音包管理面板（深色主题）](./docs/screenshots/panel-dark.png) | ![MessageSound 语音包管理面板（浅色主题）](./docs/screenshots/panel-light.png) |
+
+> 面板顶部显示扩展版本号；底部状态栏显示当前播放内容、播放进度条与播放策略。
+
 ## 目录
 
+- [界面预览](#界面预览)
 - [功能特性](#功能特性)
 - [安装](#安装)
 - [使用](#使用)
